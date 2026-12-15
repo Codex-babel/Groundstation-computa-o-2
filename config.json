@@ -1,0 +1,35 @@
+{
+    "protocol": {
+        "header": "0xFF",
+        "packet_size": 15,
+        "payload_size": 12,
+        "endianness": "<",
+        "format": "BBBfff"
+    },
+
+    "sensors": {
+        "0x01": "Altitude",
+        "0x03": "RSSI",
+        "0x04": "SNR",
+        "0x05": "Transmit Rate",
+        "0x06": "Giroscopio"
+    },
+
+    "app_settings": {
+        "theme": "dark",
+        "history_limit": 300
+    },
+
+    "COMMANDS": {
+        "CHANGE_FREQ": "0xAA",
+        "START": "0x01",
+        "STOP": "0x02",
+        "CHANGE_STATE": "0x07"
+    },
+
+    "BAUD_RATE": 115200,
+
+    "SIMULATION_MODE": true,
+
+    "STAGES": [0,1]
+}
